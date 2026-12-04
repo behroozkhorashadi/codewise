@@ -15,3 +15,8 @@ datasets/repos/
 # But NOT the folder itself and NOT settings.json (or launch.json if needed)
 !.vscode/
 !.vscode/settings.json
+
+# Final report and build tools: keep out of the public repo
+paper/Submission/
+paper/build_tools/
+paper/Signed_Copies/
